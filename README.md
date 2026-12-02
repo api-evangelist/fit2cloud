@@ -1,4 +1,4 @@
-# Fit2cloud (飞致云)
+# Fit2cloud
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,18 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fit2cloud (飞致云) is a Chinese open‑source software company offering a suite of cloud‑native products such as 1Panel, JumpServer, MaxKB, DataEase, SQLBot, MeterSphere, Halo and Cordys. It focuses on modern open‑source platforms, AI integration, and enterprise‑grade solutions, serving millions of users and thousands of paying customers across industries.
+Fit2cloud (飞致云) is a Chinese open‑source software company providing a suite of cloud‑native products such as 1Panel, JumpServer, MaxKB, DataEase, SQLBot, MeterSphere, Halo, and Cordys. It focuses on modern open‑source platforms for infrastructure management, AI‑driven knowledge bases, business intelligence, continuous testing, and low‑code development, serving millions of users and thousands of enterprise customers across industries.
 
-**Areas:** OpenSource · Cloud · AI · Enterprise · China · Software
+**Areas:** Cloud · Open-Source · Infrastructure · AI · Enterprise
 
-## Fit2cloud (飞致云) on APIs.io
+## Fit2cloud on APIs.io
 
-Everything profiled for Fit2cloud (飞致云) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fit2cloud/](https://apis.io/providers/fit2cloud/)** — or go straight to one of the APIs or properties below.
-
-### APIs (2)
-
-- [Fit2cloud API](https://apis.io/apis/fit2cloud/fit2cloud-api-2/) — API documentation for Fit2cloud products such as 1Panel, JumpServer, etc., as described in the developer docs.
-- [Fit2cloud (飞致云) API](https://apis.io/apis/fit2cloud/fit2cloud-api/) — Fit2cloud (飞致云) API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
+Everything profiled for Fit2cloud is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fit2cloud/](https://apis.io/providers/fit2cloud/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -87,38 +82,18 @@ Event-driven and webhook contracts.
 
 - [Fit2Cloud Webhooks](https://apis.io/asyncapis/fit2cloud/fit2cloud-webhooks/)
 
-#### JSON Schema (3)
-
-The data models the API reads and writes.
-
-- [PostApiV1AuthenticationAuthRequest](https://apis.io/schemas/fit2cloud/fit2cloud-post-api-v1-authentication-auth-request/)
-- [PostApiV1AuthenticationAuthRequest2](https://apis.io/schemas/fit2cloud/fit2cloud-post-api-v1-authentication-auth-request2/)
-- [PostApiV1AuthenticationAuthResponse](https://apis.io/schemas/fit2cloud/fit2cloud-post-api-v1-authentication-auth-response/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Fit2Cloud Context](https://apis.io/jsonld/fit2cloud/fit2cloud-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Fit2cloud (飞致云) API Rules](https://apis.io/rules/fit2cloud/fit2cloud-rules/)
-
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fit2cloud (飞致云) Authentication](https://apis.io/security/fit2cloud/fit2cloud-authentication/)
-- [Fit2cloud (飞致云) Domain Security](https://apis.io/security/fit2cloud/fit2cloud-domain-security/)
+- [Fit2cloud Authentication](https://apis.io/security/fit2cloud/fit2cloud-authentication/)
+- [Fit2cloud Domain Security](https://apis.io/security/fit2cloud/fit2cloud-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fit2cloud.com)
+- [Website](https://www.fit2cloud.com)
 - [Documentation](https://docs.fit2cloud.com)
 - [Getting started](https://docs.fit2cloud.com/ai-gateway/quick_start)
 - [Support](https://support.fit2cloud.com)
@@ -128,18 +103,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.5** — developing · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 29.0** — thin · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 54.3 |
-| Contract governance | 79.1 |
+| Discoverability | 55.4 |
+| Contract quality | 39.0 |
+| Contract governance | 0.0 |
 | Operational transparency | 26.2 |
-| Developer ergonomics | 40.5 |
+| Developer ergonomics | 47.6 |
 | Access clarity | 8.5 |
 
-**Agent readiness 21.5** — agent-aware
+**Agent readiness 22.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,14 +138,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 13.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.1** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fit2cloud/](https://apis.io/providers/fit2cloud/).
 
@@ -178,7 +153,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fit2cloud (飞致云): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fit2cloud: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
